@@ -1,6 +1,6 @@
 html {
     background-image: none !important;
-    background-color: #1fa3f5 !important;
+    background-color: #080809 !important;
     color: #ffffff;
     text-align: center;
     overflow: hidden;
@@ -13,27 +13,9 @@ body {
     margin: 0;
     padding: 0;
     overflow: hidden;
-    background-color: #1fa3f5;
-    background-image: radial-gradient(circle at center, #32b2ff 0%, #1fa3f5 62%, #1495e6 100%);
-    color: #ffffff;
+    background-color: #080809;
+    color: white;
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-}
-
-body::before {
-    content: "";
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    margin-top: -105px;
-    margin-left: -80px;
-    width: 160px;
-    height: 160px;
-    z-index: 0;
-    pointer-events: none;
-    background-image: url("pic.png");
-    background-position: center center;
-    background-repeat: no-repeat;
-    background-size: contain;
 }
 
 h1 {
@@ -42,9 +24,9 @@ h1 {
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
     font-weight: bold;
     letter-spacing: 1px;
-    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    text-shadow: 0.1em 0.1em 0.2em black;
     font-size: 38px;
-    color: #ffffff;
+    color: white;
 }
 
 h1.credits-line {
@@ -58,7 +40,6 @@ h1.credits-line {
     z-index: 1;
     font-size: 30px;
     font-weight: normal;
-    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
     margin-top: 30px !important;
 }
 
@@ -78,7 +59,7 @@ hr {
     margin-right: auto;
     border: 0;
     height: 1px;
-    background: rgba(255, 255, 255, 0.35);
+    background: #2c3540;
 }
 
 #progress {
