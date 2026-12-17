@@ -1,11 +1,10 @@
 CACHE MANIFEST
-# v1.2
+# v1.3
 
 CACHE:
 index.html
 cache_wobkot.html
 style.css
-pic.png
 goldhen.bin
 fan.bin
 wobkot/kernel.js
