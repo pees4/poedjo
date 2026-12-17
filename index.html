@@ -2,11 +2,11 @@
 <html>
 <head>
 <meta charset="utf-8">
-<title>Auto JB PS4 5.05 - 14.02</title>
+<title>Auto JB PS4 5.05 - 14.04</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>POEDJO GAME</h1>
+<h1>Poedjo Games</h1>
 <hr>
 <br>
 <h1 id="msgs" style="font-size: 30px;margin-top: 65px;margin-bottom: 455px;">Loading...</h1><br>
@@ -36,12 +36,17 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
     if (!isPS4) {
-        msgs.innerHTML = "Hanya untuk PS4 Firmware 5.05 - 14.02";
+        msgs.innerHTML = "Hanya untuk PS4 Firmware 5.05 - 14.04";
         return;
     }
 
     if (fwNum >= 6.70 && fwNum <= 8.52) {
         window.location.replace("psfree-lapse/index.html");
+        return;
+    }
+
+    if (fwNum === 14.04) {
+        window.location.replace("slopkit-blackpool/index.html");
         return;
     }
 
